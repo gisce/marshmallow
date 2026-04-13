@@ -10,7 +10,7 @@ wheel
 twine
 
 # Testing
-pytest==3.0.2
+pytest==9.0.3
 tox>=1.5.0
 simplejson
 
